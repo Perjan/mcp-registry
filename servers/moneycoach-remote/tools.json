@@ -1,0 +1,62 @@
+[
+  {
+    "name": "list_accounts",
+    "description": "List your accounts and their balances",
+    "arguments": []
+  },
+  {
+    "name": "get_account_details",
+    "description": "Get the details and balance of one account",
+    "arguments": []
+  },
+  {
+    "name": "list_budgets",
+    "description": "List your budgets and how much is left",
+    "arguments": []
+  },
+  {
+    "name": "get_budget_details",
+    "description": "Get the details of one budget",
+    "arguments": []
+  },
+  {
+    "name": "list_goals",
+    "description": "List your savings goals and their progress",
+    "arguments": []
+  },
+  {
+    "name": "get_goal_details",
+    "description": "Get the details of one savings goal",
+    "arguments": []
+  },
+  {
+    "name": "list_subscriptions",
+    "description": "List your subscriptions and recurring payments",
+    "arguments": []
+  },
+  {
+    "name": "search_transactions",
+    "description": "Search your transactions by period, category or text",
+    "arguments": []
+  },
+  {
+    "name": "get_net_worth",
+    "description": "Get your net worth across all accounts",
+    "arguments": []
+  },
+  {
+    "name": "get_spending_summary",
+    "description": "Summarize your spending over a period",
+    "arguments": []
+  },
+  {
+    "name": "get_cash_flow",
+    "description": "Compare your income and expenses over a period",
+    "arguments": []
+  },
+  {
+    "name": "get_upcoming_bills",
+    "description": "List the bills and payments due soon",
+    "arguments": []
+  }
+]

@@ -1,0 +1,22 @@
+name: moneycoach-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - personal-finance
+    - budgeting
+    - remote
+about:
+  title: MoneyCoach
+  description: Read-only access to your MoneyCoach budgets, accounts, transactions, bills, subscriptions, savings goals and net worth
+  icon: https://www.google.com/s2/favicons?domain=moneycoach.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.moneycoach.ai/mcp
+oauth:
+  - provider: moneycoach-remote
+    secret: moneycoach-remote.personal_access_token
+    env: MONEYCOACH_REMOTE_PERSONAL_ACCESS_TOKEN
